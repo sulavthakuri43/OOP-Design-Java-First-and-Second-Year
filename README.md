@@ -1,4 +1,4 @@
-# Object-Oriented Programming & Design (Year 2)
+# Object-Oriented Programming & Design
 
 My workshop solutions and study notes Object-Oriented Programming and Design.
 
