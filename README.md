@@ -1,6 +1,6 @@
 # Object-Oriented Programming & Design (Year 2)
 
-My workshop solutions and study notes for second-year Object-Oriented Programming and Design.
+My workshop solutions and study notes Object-Oriented Programming and Design.
 
 ## Contents
 
