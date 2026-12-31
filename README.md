@@ -6,6 +6,7 @@ My workshop solutions and study notes Object-Oriented Programming and Design.
 
 - `workshops/` – workshop code
 - `notes/` – OOP notes
+- `UML/` - UML diagrams
 
 ## Author
 
